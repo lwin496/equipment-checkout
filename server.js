@@ -26,8 +26,8 @@ app.get('/', (req, res) =>{
 })
 
 let newID = Math.max(0, ...equipment.map(item => item.equipmentId)) + 1
-console.log('Existing IDs:', equipment.map(item => item.equipmentId))
-console.log('Starting newID:', newID)
+// console.log('Existing IDs:', equipment.map(item => item.equipmentId))
+// console.log('Starting newID:', newID)
 
 app.use(express.json())
 app.post('/api/inventory', (req, res) =>{ 

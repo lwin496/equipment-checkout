@@ -12,7 +12,7 @@
             <section class="flex py-5 mx-10 justify-start">
                   <form id="equipment-add-form">
                         <label for="equipment-add" class="mx-2">Equipment name</label>
-                        <input type="text" class="bg-white mx-2 p-1 text-black focus:outline-[#002fff]" id="equipment-add">
+                        <input type="text" class="bg-white mx-2 p-1 text-black focus:outline-[#002fff]" id="equipment-add" name="equipmentName">
                         <button class="bg-[#ffd43b] text-black p-1 hover:bg-amber-500" type="submit">Add item</button>
                   </form>
                   
@@ -23,8 +23,8 @@
                               <label for="equipment-dropdown" class="">Filter</label>
                               <select name="equipment-dropdown" id="equipment-dropdown" class="border-2 border-gray-400">
                                     <option value="all-equipment">All equipment</option>
-                                    <option value="available-equipment">Available</option>
-                                    <option value="checked-equipment">Checked out</option>
+                                    <option value="checked-in">Available</option>
+                                    <option value="checked-out">Checked out</option>
                               </select>
                         </div>
            
